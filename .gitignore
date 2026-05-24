@@ -1,0 +1,15 @@
+# Terraform generated files
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+#Terraform lock file
+.terraform.lock.hcl
+
+#Variable files
+*.tfvars
+*.tfvars.json
+
+.vscode/
